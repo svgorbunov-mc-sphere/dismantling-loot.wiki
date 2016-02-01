@@ -1,27 +1,30 @@
-Welcome to the Dismantling Armor Mod wiki!
+Welcome to the Dismantling Loot Mod!
 
-The modification adds a few recipes for furnace:
+This mod may be useful to those who:
 
-![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/iron_boots_recipe.png)
+- likes to hunt monsters;
+- explore abandoned temples and strongholds;
+- to seek adventure in the dungeons of the mods;
+- don't like to throw away things found.
 
-![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/iron_helmet_recipe.png)
+Modification Dismantling Loot adds a number of recipes that provide a lot of resources from loot.
 
-![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/iron_chestplate_recipe.png)
+It allows you to:
 
-![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/iron_leggings_recipe.png)
-
-![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/chain_boots_recipe.png)
-
-![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/chain_helmet_recipe.png)
-
-![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/chainmail_recipe.png)
-
-![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/chain_leggings_recipe.png)
+1. Remelt in the furnace metal armor (iron, chain, gold). Will be obtained approximately 50% ingots, needed to create. Example,
 
 ![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/gold_boots_recipe.png)
 
-![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/gold_helmet_recipe.png)
+2. Dismantling on a craft table with leather and diamond armor. Example,
 
-![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/gold_chestplate_recipe.png)
+![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/leather_chestplate_recipe.png)
 
-![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/gold_leggings_recipe.png)
+3. Dismantling on a workbench the following items:
+- pickaxe (iron, gold, diamond);
+- axe (iron, gold, diamond);
+- hoe (iron, gold, diamond);
+- sword (iron, gold, diamond);
+
+Example,
+
+![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/iron_pickaxe_recipe.png)
