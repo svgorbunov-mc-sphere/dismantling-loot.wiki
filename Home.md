@@ -18,7 +18,7 @@ It allows you to:
 - Dismantling on a craft table with leather and diamond armor. Example,
 
 ![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/leather_chestplate_recipe.png)
-- Dismantling on a workbench the following items:
+- Dismantling on a craft table the following items:
     - pickaxe (iron, gold, diamond);
     - axe (iron, gold, diamond);
     - hoe (iron, gold, diamond);
