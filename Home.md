@@ -15,10 +15,10 @@ It allows you to:
 
 ![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/gold_boots_recipe.png)
 
-- The dismantling of leather and diamond armor at a craft table. Example,
+- The dismantling of leather and diamond armor at the craft table. Example,
 
 ![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/leather_chestplate_recipe.png)
-- Dismantling on a craft table the following items:
+- Dismantling on the craft table the following items:
     - pickaxe (iron, gold, diamond);
     - axe (iron, gold, diamond);
     - hoe (iron, gold, diamond);
