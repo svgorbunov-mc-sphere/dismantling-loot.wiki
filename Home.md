@@ -11,19 +11,18 @@ Modification Dismantling Loot adds a number of recipes that provide a lot of res
 
 It allows you to:
 
-1. Remelt in the furnace metal armor (iron, chain, gold). Will be obtained approximately 50% ingots, needed to create. Example,
+- Remelt in the furnace metal armor (iron, chain, gold). Will be obtained approximately 50% ingots, needed to create. Example,
 
 ![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/gold_boots_recipe.png)
 
-2. Dismantling on a craft table with leather and diamond armor. Example,
+- Dismantling on a craft table with leather and diamond armor. Example,
 
 ![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/leather_chestplate_recipe.png)
-
-3. Dismantling on a workbench the following items:
-- pickaxe (iron, gold, diamond);
-- axe (iron, gold, diamond);
-- hoe (iron, gold, diamond);
-- sword (iron, gold, diamond);
+- Dismantling on a workbench the following items:
+    - pickaxe (iron, gold, diamond);
+    - axe (iron, gold, diamond);
+    - hoe (iron, gold, diamond);
+    - sword (iron, gold, diamond);
 
 Example,
 
