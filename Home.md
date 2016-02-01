@@ -25,3 +25,5 @@ The modification adds a few recipes for furnace:
 ![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/gold_chestplate_recipe.png)
 
 ![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/gold_leggings_recipe.png)
+
+[Support development!](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=84SH5WMATQJSL&lc=US&item_name=svgorbunov&item_number=dismantling%2darmor&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
