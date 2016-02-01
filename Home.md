@@ -17,3 +17,11 @@ The modification adds a few recipes for furnace:
 ![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/chainmail_recipe.png)
 
 ![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/chain_leggings_recipe.png)
+
+![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/gold_boots_recipe.png)
+
+![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/gold_helmet_recipe.png)
+
+![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/gold_chestplate_recipe.png)
+
+![](https://github.com/svgorbunov/dismantling-armor/blob/master/wiki/media/gold_leggings_recipe.png)
